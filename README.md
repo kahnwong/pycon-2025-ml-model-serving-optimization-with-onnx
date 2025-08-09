@@ -10,4 +10,5 @@ uv sync
 
 ```bash
 uv run python3 src/01_train_rdf.py
+uv run python3 src/02_convert_to_onnx.py
 ```
