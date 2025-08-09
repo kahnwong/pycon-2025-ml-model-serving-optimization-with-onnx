@@ -6,7 +6,7 @@ fn main() -> ort::Result<()> {
     let session = Session::builder()?
         .with_optimization_level(GraphOptimizationLevel::Level3)?
         .with_intra_threads(4)?
-        .commit_from_file("../../data/model/model.onnx")?;
+        .commit_from_file("data/model/model.onnx")?;
 
     // prep data
     let data = vec![
