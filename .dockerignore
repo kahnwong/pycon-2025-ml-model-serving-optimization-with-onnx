@@ -1,0 +1,9 @@
+# project
+__pycache__
+run.sh
+
+# data
+benchmark*.json
+
+# Added by cargo
+**/target
