@@ -1,0 +1,23 @@
+[project]
+name = "pycon-2025-ml-model-serving-optimization-with-onnx"
+version = "0.1.0"
+description = "Code for Pycon 2025 workshop: ML Model Serving Optimization with ONNX"
+readme = "README.md"
+authors = [
+    { name = "Karn Wong", email = "karn@karnwong.me" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "joblib>=1.5.1",
+    "numpy>=2.3.2",
+    "onnxruntime>=1.22.1",
+    "scikit-learn>=1.7.1",
+    "skl2onnx>=1.19.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
