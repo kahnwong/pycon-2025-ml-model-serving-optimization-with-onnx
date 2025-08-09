@@ -5,6 +5,7 @@ run.sh
 # data
 data
 benchmark*.json*
+*.png
 
 
 # Added by cargo
