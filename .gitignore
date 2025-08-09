@@ -1,2 +1,7 @@
+# project
 __pycache__
+run.sh
+
+# data
 data
+benchmark*.json
