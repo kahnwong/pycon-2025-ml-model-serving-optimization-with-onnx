@@ -1,0 +1,8 @@
+[package]
+name = "pycon-2025-ml-model-serving-optimization-with-onnx"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ndarray = "0.16.1"
+ort = "2.0.0-rc.6"
