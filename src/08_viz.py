@@ -85,16 +85,35 @@ print("")
 python_fastapi_onnx = df[df.kind == "python_fastapi"][df.model_type == "onnx"][
     "median"
 ].to_list()[0]
-rust_axum_scikitlearn = df[df.kind == "rust_axum"][df.model_type == "onnx"][
+rust_axum_onnx = df[df.kind == "rust_axum"][df.model_type == "onnx"][
     "median"
 ].to_list()[0]
 rust_axum_onnx_performance_boost = (
-    python_fastapi_onnx - rust_axum_scikitlearn
+    python_fastapi_onnx - rust_axum_onnx
 ) / python_fastapi_onnx
 print(f"Python Fastapi ONNX median runtime: {python_fastapi_onnx:.4f}s")
-print(f"Rust Axum ONNX median runtime: {rust_axum_scikitlearn:.4f}s")
+print(f"Rust Axum ONNX median runtime: {rust_axum_onnx:.4f}s")
 print(f"Rust Axum ONNX performance difference: {rust_axum_onnx_performance_boost:.4f}s")
 print(
     f"Rust Axum ONNX performance boost: {rust_axum_onnx_performance_boost * 100:.2f}%"
 )
 print("")
+
+# python scikitlearn vs rust onnx
+python_fastapi_scikitlearn = df[df.kind == "python_fastapi"][
+    df.model_type == "scikitlearn"
+]["median"].to_list()[0]
+rust_axum_onnx = df[df.kind == "rust_axum"][df.model_type == "onnx"][
+    "median"
+].to_list()[0]
+python_scikitlearn_rust_onnx_performance_boost = (
+    python_fastapi_scikitlearn - rust_axum_onnx
+) / python_fastapi_scikitlearn
+print(f"Python Fastapi scikitlearn median runtime: {python_fastapi_scikitlearn:.4f}s")
+print(f"Rust Axum ONNX median runtime: {rust_axum_onnx:.4f}s")
+print(
+    f"Python Fastapi's scikitlearn vs Rust Axum's ONNX performance difference: {python_scikitlearn_rust_onnx_performance_boost:.4f}s"
+)
+print(
+    f"Python Fastapi's scikitlearn vs Rust Axum's ONNX performance boost: {python_scikitlearn_rust_onnx_performance_boost * 100:.2f}%"
+)
