@@ -54,6 +54,7 @@ python_plain_onnx = df[df.kind == "python_plain"][df.model_type == "onnx"][
 python_plain_onnx_performance_boost = (
     python_plain_scikitlearn - python_plain_onnx
 ) / python_plain_scikitlearn
+print("===== Single-Run in Python: scikit-learn vs ONNX =====")
 print(f"Plain scikit-learn median runtime: {python_plain_scikitlearn:.2f}s")
 print(f"Plain ONNX median runtime: {python_plain_onnx:.2f}s")
 print(f"Plain ONNX performance difference: {python_plain_onnx_performance_boost:.2f}s")
@@ -70,6 +71,7 @@ python_fastapi_onnx = df[df.kind == "python_fastapi"][df.model_type == "onnx"][
 python_fastapi_onnx_performance_boost = (
     python_fastapi_scikitlearn - python_fastapi_onnx
 ) / python_fastapi_scikitlearn
+print("===== Python's FastAPI: scikit-learn vs ONNX =====")
 print(f"Fastapi scikit-learn median runtime: {python_fastapi_scikitlearn:.4f}s")
 print(f"Fastapi ONNX median runtime: {python_fastapi_onnx:.4f}s")
 print(
@@ -91,6 +93,7 @@ rust_axum_onnx = df[df.kind == "rust_axum"][df.model_type == "onnx"][
 rust_axum_onnx_performance_boost = (
     python_fastapi_onnx - rust_axum_onnx
 ) / python_fastapi_onnx
+print("===== API: Python's ONNX vs Rust's ONNX =====")
 print(f"Python Fastapi ONNX median runtime: {python_fastapi_onnx:.4f}s")
 print(f"Rust Axum ONNX median runtime: {rust_axum_onnx:.4f}s")
 print(f"Rust Axum ONNX performance difference: {rust_axum_onnx_performance_boost:.4f}s")
@@ -109,11 +112,12 @@ rust_axum_onnx = df[df.kind == "rust_axum"][df.model_type == "onnx"][
 python_scikitlearn_rust_onnx_performance_boost = (
     python_fastapi_scikitlearn - rust_axum_onnx
 ) / python_fastapi_scikitlearn
-print(f"Python Fastapi scikitlearn median runtime: {python_fastapi_scikitlearn:.4f}s")
+print("===== API: Python's scikit-learn vs Rust's ONNX =====")
+print(f"Python Fastapi scikit-learn median runtime: {python_fastapi_scikitlearn:.4f}s")
 print(f"Rust Axum ONNX median runtime: {rust_axum_onnx:.4f}s")
 print(
-    f"Python Fastapi's scikitlearn vs Rust Axum's ONNX performance difference: {python_scikitlearn_rust_onnx_performance_boost:.4f}s"
+    f"Python Fastapi's scikit-learn vs Rust Axum's ONNX performance difference: {python_scikitlearn_rust_onnx_performance_boost:.4f}s"
 )
 print(
-    f"Python Fastapi's scikitlearn vs Rust Axum's ONNX performance boost: {python_scikitlearn_rust_onnx_performance_boost * 100:.2f}%"
+    f"Python Fastapi's scikit-learn vs Rust Axum's ONNX performance boost: {python_scikitlearn_rust_onnx_performance_boost * 100:.2f}%"
 )
