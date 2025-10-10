@@ -1,4 +1,4 @@
-# need to pin to bookwork: <https://github.com/pykeio/ort/issues/374>
+# need to pin to bookworm: <https://github.com/pykeio/ort/issues/374>
 FROM rust:1.89-bookworm AS build
 
 WORKDIR /build
