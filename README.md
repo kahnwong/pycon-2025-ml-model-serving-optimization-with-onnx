@@ -1,16 +1,7 @@
 # pycon-2025-ml-model-serving-optimization-with-onnx
 
-## Pre-reqs
+Download slides at [karnwong.me](https://karnwong.me/speaking).
 
-Install following:
-- python3
-- uv
-- hurl
-- hyperfine
-- docker
+## QR Code to this Repo
 
-## Setup
-
-```bash
-uv sync
-```
+![qr](qr.webp)
