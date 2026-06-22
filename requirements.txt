@@ -18,7 +18,7 @@ fastapi==0.116.1
     # via pycon-2025-ml-model-serving-optimization-with-onnx
 flatbuffers==25.2.10
     # via onnxruntime
-fonttools==4.59.0
+fonttools==4.61.0
     # via matplotlib
 h11==0.16.0
     # via uvicorn
