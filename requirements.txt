@@ -59,7 +59,7 @@ pandas==2.3.1
     # via
     #   pycon-2025-ml-model-serving-optimization-with-onnx
     #   seaborn
-pillow==11.3.0
+pillow==12.1.1
     # via matplotlib
 protobuf==6.31.1
     # via
